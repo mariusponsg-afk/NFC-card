@@ -1,0 +1,12 @@
+services:
+  - type: web
+    name: un-petit-avis
+    runtime: static
+    repo: https://github.com/mariusponsg-afk/NFC-card
+    branch: main
+    buildCommand: echo 'Static site'
+    staticPublishPath: .
+    autoDeployTrigger: commit
+    domains:
+      - unpetitavis.fr
+    renderSubdomainPolicy: enabled
